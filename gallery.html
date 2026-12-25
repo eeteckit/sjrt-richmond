@@ -107,28 +107,25 @@
             border-image: linear-gradient(to right, #81ecff, transparent) 1;
         }
     </style>
+<link rel="stylesheet" href="./warm-theme.css"/>
 </head>
 <body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary">
 <nav class="sticky top-0 z-50 bg-[#040a0f]/90 backdrop-blur-md border-b border-primary/20">
-<div class="max-w-7xl mx-auto px-4 md:px-6 h-20 flex items-center justify-between relative">
-<div class="flex items-center md:hidden z-30">
-<button id="mobileMenuBtn" class="text-white hover:text-primary transition-colors focus:outline-none">
+<div class="max-w-7xl mx-auto px-4 md:px-6 h-20 md:h-28 flex items-center justify-between relative">
+<div class="flex items-center gap-3 z-30">
+<button id="mobileMenuBtn" class="md:hidden text-white hover:text-primary transition-colors focus:outline-none">
 <span class="material-symbols-outlined text-3xl">menu</span>
 </button>
+<a href="code.html" aria-label="SJRT Richmond Home" class="flex items-center group">
+<img src="./logo.png" alt="SJRT Richmond Logo" class="h-16 md:h-24 w-auto object-contain logo-fade transition-transform duration-500 group-hover:scale-105"/>
+</a>
 </div>
 <div class="hidden md:flex items-center gap-6 font-headline text-xs lg:text-sm uppercase tracking-wider font-bold z-30">
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="code.html">Home</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="about.html">About Us</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="coaches.html">Coaches</a>
 <a class="text-primary border-b-2 border-primary pb-1 transition-all" href="gallery.html">Gallery</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="events.html">Events</a>
-</div>
-<div class="hidden md:block"></div>
-<div class="flex items-center gap-4 z-30">
-<a class="hidden lg:inline-block text-on-surface-variant hover:text-primary transition-colors cursor-pointer font-headline text-xs uppercase tracking-wider font-bold" href="code.html#routines">Routines</a>
-<button id="navJoinBtn" class="bg-primary/10 hover:bg-primary/20 border border-primary/40 text-primary px-3 py-1.5 md:px-5 md:py-2.5 rounded-sm sports-skew transition-all font-headline font-bold text-[10px] md:text-xs uppercase tracking-widest flex items-center gap-1 md:gap-2">
-<span class="sports-skew-inner flex items-center gap-1 md:gap-1.5"><span class="material-symbols-outlined text-xs md:text-sm">bolt</span> <span class="hidden sm:inline">Join Team</span><span class="sm:hidden">Join</span></span>
-</button>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="about.html">About Us</a>
 </div>
 </div>
 </nav>
@@ -142,107 +139,116 @@
 </div>
 <div class="flex flex-col gap-3 font-headline text-sm uppercase tracking-wider font-bold">
 <a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="code.html">Home</a>
-<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="about.html">About Us</a>
 <a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="coaches.html">Coaches</a>
 <a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="gallery.html">Performance Gallery</a>
 <a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="events.html">Events</a>
-<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="code.html#routines">Watch Routines</a>
+<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="about.html">About Us</a>
 </div>
 </div>
 <!-- Performance Gallery Section -->
 <section class="py-24 max-w-7xl mx-auto px-6 border-b border-primary/10" id="performance-gallery">
-<div class="mb-12">
+<div class="mb-8">
 <span class="font-headline text-xs uppercase tracking-[0.25em] text-primary font-bold">On Stage &amp; In Action</span>
 <h2 class="font-headline text-3xl md:text-5xl font-black uppercase tracking-tight text-white mt-2">Performance <span class="text-primary neon-glow-text">Gallery</span></h2>
 </div>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-01.jpg" alt="Touch-A-Truck Double Dutch 2023" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Touch-A-Truck Double Dutch</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-02.jpg" alt="Double Dutch Party on the Avenues" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Party on the Avenues</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-03.jpg" alt="Traveling Routine Party on the Avenues" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Traveling Routine</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-04.jpg" alt="Party on the Avenues 2023" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Avenues Showcase</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-05.jpg" alt="Group Picture Party on the Avenues" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Team Group Photo</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-06.jpg" alt="Downes Performance 2023" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Downes Showcase</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-07.jpg" alt="Beginning of Season 2023" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Season Kickoff</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-08.jpeg" alt="Audience Participation" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Audience Participation</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-09.jpeg" alt="American Heart Routine" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">American Heart Routine</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-10.jpg" alt="Double Dutch Performance" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Double Dutch Precision</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-11.jpg" alt="October Performance" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Fall Showcase</span>
-</div>
-</div>
-<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3]">
-<img src="./Galeria/performance/perf-12.jpg" alt="December Performance" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-<span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">Winter Showcase</span>
-</div>
-</div>
+
+<!-- Album Filter Pills -->
+<div id="albumFilterBar" class="flex flex-wrap items-center gap-2 mb-10 pb-4 border-b border-primary/10"></div>
+
+<!-- Gallery Albums Container (Ordered Most Recent to Oldest by Album) -->
+<div id="galleryAlbumsContainer" class="space-y-14">
+<div class="text-center py-12 text-on-surface-variant font-headline text-sm uppercase tracking-widest">Loading gallery...</div>
 </div>
 </section>
 
-<section class="py-24 relative overflow-hidden">
-<div class="max-w-5xl mx-auto px-6 text-center">
-<div class="p-12 md:p-20 rounded-2xl bg-gradient-to-br from-[#0c1824] to-[#04090e] border border-primary/30 relative overflow-hidden shadow-2xl">
+<section id="squad-registration" class="py-24 relative overflow-hidden">
+<div class="max-w-5xl mx-auto px-6">
+<div class="p-8 md:p-14 rounded-2xl bg-gradient-to-br from-[#0c1824] to-[#04090e] border border-primary/30 relative overflow-hidden shadow-2xl">
 <div class="absolute top-0 right-0 w-80 h-80 bg-primary/10 blur-[100px] -mr-32 -mt-32"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+<div class="lg:col-span-5 text-center lg:text-left">
 <span class="inline-block px-3 py-1 bg-primary/10 border border-primary/40 sports-skew text-xs font-headline font-black text-primary uppercase tracking-widest mb-6">BECOME AN ATHLETE</span>
-<h2 class="font-headline text-5xl md:text-7xl font-black italic text-white mb-6 tracking-tighter">READY TO SWING?</h2>
-<p class="text-on-surface-variant text-lg mb-10 max-w-2xl mx-auto font-medium">
-                        Whether you're training for speed relays or freestyle tricks, join Richmond's high-velocity athletic family and push your limits.
-                    </p>
-<button id="ctaJoinBtn" class="kinetic-gradient text-on-primary font-headline font-black uppercase tracking-wider px-12 py-5 rounded-sm sports-skew shadow-[0_0_30px_rgba(129,236,255,0.4)] hover:scale-105 transition-all text-base">
-<span class="sports-skew-inner">JOIN THE MOVEMENT</span>
-</button>
+<h2 class="font-headline text-4xl md:text-6xl font-black italic text-white mb-4 tracking-tighter">READY TO SWING?</h2>
+<p class="text-on-surface-variant text-base md:text-lg font-medium mb-6">
+    Whether you're training for speed relays or freestyle tricks, join Richmond's high-velocity athletic family and push your limits.
+</p>
+<div class="hidden lg:block border-t border-primary/20 pt-6">
+    <h3 class="font-headline font-black italic text-xl text-primary uppercase tracking-tight">SQUAD REGISTRATION</h3>
+    <p class="text-on-surface-variant text-xs mt-1">Complete the form to join the elite athletes of Richmond.</p>
+</div>
+</div>
+<div class="lg:col-span-7 bg-[#08121a]/90 rounded-xl border border-primary/25 p-6 md:p-8 shadow-[0_0_40px_rgba(0,227,253,0.12)]">
+<div class="text-center lg:hidden mb-6">
+    <h3 class="font-headline font-black italic text-2xl text-white uppercase tracking-tighter mb-1">SQUAD REGISTRATION</h3>
+    <p class="text-on-surface-variant text-xs">Join the elite athletes of Richmond.</p>
+</div>
+<form id="joinForm" action="https://formsubmit.co/ccswngers@comcast.net" method="POST" class="space-y-4" onsubmit="return validateJoinCaptcha(event);">
+    <input type="hidden" name="_subject" value="New SJRT Team Registration">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+            <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Full Name</label>
+            <input type="text" id="joinFullName" name="full_name" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="e.g. Marcus Vance">
+        </div>
+        <div>
+            <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Email</label>
+            <input type="email" name="email" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="athlete@example.com">
+        </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+            <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Phone Number</label>
+            <input type="tel" name="phone" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="(555) 123-4567">
+        </div>
+        <div>
+            <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Experience Level</label>
+            <select name="experience_level" class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors appearance-none">
+                <option>Beginner (Fundamentals)</option>
+                <option>Intermediate (Double Unders)</option>
+                <option>Advanced (Performance)</option>
+                <option>Pro (Elite)</option>
+            </select>
+        </div>
+    </div>
+    <div>
+        <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Address</label>
+        <input type="text" name="address" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="Street, City, State, ZIP">
+    </div>
+    <div>
+        <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Human Verification: <span id="captchaQuestion" class="text-white"></span></label>
+        <input type="number" id="captchaInput" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="Enter answer">
+        <p id="captchaError" class="text-error text-xs mt-1 hidden">Incorrect answer. Please try again.</p>
+    </div>
+    <button type="submit" class="w-full mt-2 kinetic-gradient text-on-primary font-headline font-black uppercase tracking-wider px-6 py-4 rounded-sm sports-skew shadow-[0_0_20px_rgba(129,236,255,0.3)] hover:scale-[1.02] transition-all">
+        <span class="sports-skew-inner block">SUBMIT APPLICATION</span>
+    </button>
+</form>
+<script>
+    let captchaAnswer = 0;
+    function generateCaptcha() {
+        const a = Math.floor(Math.random() * 9) + 1;
+        const b = Math.floor(Math.random() * 9) + 1;
+        captchaAnswer = a + b;
+        const q = document.getElementById('captchaQuestion');
+        if (q) q.textContent = a + ' + ' + b + ' = ?';
+    }
+    generateCaptcha();
+    function validateJoinCaptcha(e) {
+        const val = parseInt(document.getElementById('captchaInput').value, 10);
+        const err = document.getElementById('captchaError');
+        if (val !== captchaAnswer) {
+            e.preventDefault();
+            err.classList.remove('hidden');
+            generateCaptcha();
+            return false;
+        }
+        err.classList.add('hidden');
+        return true;
+    }
+</script>
+</div>
+</div>
 </div>
 </div>
 </section>
@@ -269,80 +275,6 @@
 </div>
 </div>
 </footer>
-
-<!-- Join Modal -->
-<div id="joinModal" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300">
-    <div class="relative w-full max-w-md mx-4 bg-[#08121a] rounded-xl border border-primary/30 shadow-[0_0_50px_rgba(0,227,253,0.2)] p-8 max-h-[95vh] overflow-y-auto">
-        <button id="closeJoinModalBtn" class="absolute top-4 right-4 z-10 text-white/70 hover:text-primary transition-colors flex items-center justify-center">
-            <span class="material-symbols-outlined">close</span>
-        </button>
-        <div class="text-center mb-6">
-            <h3 class="font-headline font-black italic text-3xl text-white uppercase tracking-tighter mb-2">SQUAD REGISTRATION</h3>
-            <p class="text-on-surface-variant text-sm">Join the elite athletes of Richmond.</p>
-        </div>
-        <form id="joinForm" action="https://formsubmit.co/ccswngers@comcast.net" method="POST" class="space-y-4" onsubmit="return validateJoinCaptcha(event);">
-            <input type="hidden" name="_subject" value="New SJRT Team Registration">
-            <input type="hidden" name="_captcha" value="true">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-            <div>
-                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Full Name</label>
-                <input type="text" name="full_name" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="e.g. Marcus Vance">
-            </div>
-            <div>
-                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Email</label>
-                <input type="email" name="email" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="athlete@example.com">
-            </div>
-            <div>
-                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Phone Number</label>
-                <input type="tel" name="phone" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="(555) 123-4567">
-            </div>
-            <div>
-                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Address</label>
-                <input type="text" name="address" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="Street, City, State, ZIP">
-            </div>
-            <div>
-                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Experience Level</label>
-                <select name="experience_level" class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors appearance-none">
-                    <option>Beginner (Fundamentals)</option>
-                    <option>Intermediate (Double Unders)</option>
-                    <option>Advanced (Performance)</option>
-                    <option>Pro (Elite)</option>
-                </select>
-            </div>
-            <div>
-                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Human Verification: <span id="captchaQuestion" class="text-white"></span></label>
-                <input type="number" id="captchaInput" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="Enter answer">
-                <p id="captchaError" class="text-error text-xs mt-1 hidden">Incorrect answer. Please try again.</p>
-            </div>
-            <button type="submit" class="w-full mt-4 kinetic-gradient text-on-primary font-headline font-black uppercase tracking-wider px-6 py-4 rounded-sm sports-skew shadow-[0_0_20px_rgba(129,236,255,0.3)] hover:scale-105 transition-all">
-                <span class="sports-skew-inner block">SUBMIT APPLICATION</span>
-            </button>
-        </form>
-        <script>
-            let captchaAnswer = 0;
-            function generateCaptcha() {
-                const a = Math.floor(Math.random() * 9) + 1;
-                const b = Math.floor(Math.random() * 9) + 1;
-                captchaAnswer = a + b;
-                const q = document.getElementById('captchaQuestion');
-                if (q) q.textContent = a + ' + ' + b + ' = ?';
-            }
-            generateCaptcha();
-            function validateJoinCaptcha(e) {
-                const val = parseInt(document.getElementById('captchaInput').value, 10);
-                const err = document.getElementById('captchaError');
-                if (val !== captchaAnswer) {
-                    e.preventDefault();
-                    err.classList.remove('hidden');
-                    generateCaptcha();
-                    return false;
-                }
-                err.classList.add('hidden');
-                return true;
-            }
-        </script>
-    </div>
-</div>
 
 <!-- Video Modal -->
 <div id="videoModal" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 p-2 sm:p-4 overflow-y-auto">
@@ -471,35 +403,666 @@
         if (e.target === modal) closeModal();
     });
 
-    // Join Modal Logic
-    const joinModal = document.getElementById('joinModal');
-    const closeJoinBtn = document.getElementById('closeJoinModalBtn');
-    
+    // Squad Registration scroll helper
     const navJoinBtn = document.getElementById('navJoinBtn');
     const heroJoinBtn = document.getElementById('heroJoinBtn');
-    const ctaJoinBtn = document.getElementById('ctaJoinBtn');
 
     function openJoinModal() {
-        joinModal.classList.remove('hidden');
-        setTimeout(() => {
-            joinModal.classList.remove('opacity-0');
-        }, 10);
-    }
-
-    function closeJoinModal() {
-        joinModal.classList.add('opacity-0');
-        setTimeout(() => {
-            joinModal.classList.add('hidden');
-        }, 300);
+        const regSection = document.getElementById('squad-registration');
+        if (regSection) {
+            regSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            const nameInput = document.getElementById('joinFullName');
+            if (nameInput) setTimeout(() => nameInput.focus({ preventScroll: true }), 450);
+        }
     }
 
     if(navJoinBtn) navJoinBtn.addEventListener('click', openJoinModal);
     if(heroJoinBtn) heroJoinBtn.addEventListener('click', openJoinModal);
-    if(ctaJoinBtn) ctaJoinBtn.addEventListener('click', openJoinModal);
-    closeJoinBtn.addEventListener('click', closeJoinModal);
-
-    joinModal.addEventListener('click', (e) => {
-        if (e.target === joinModal) closeJoinModal();
-    });
 </script>
+
+<!-- Admin Login Modal -->
+<div id="adminLoginModal" class="fixed inset-0 z-[110] flex items-center justify-center bg-black/90 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 p-4">
+    <div class="relative w-full max-w-sm bg-[#08121a] rounded-xl border border-primary/30 shadow-[0_0_50px_rgba(0,227,253,0.2)] p-8">
+        <button id="closeAdminLoginBtn" class="absolute top-4 right-4 text-white/70 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <div class="text-center mb-6">
+            <span class="material-symbols-outlined text-primary text-3xl mb-2">admin_panel_settings</span>
+            <h3 class="font-headline font-black italic text-2xl text-white uppercase tracking-tighter">GALLERY ADMIN</h3>
+            <p class="text-on-surface-variant text-xs mt-1">Sign in to add or remove gallery photos.</p>
+        </div>
+        <form id="adminLoginForm" class="space-y-4">
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Username</label>
+                <input type="text" id="adminUsername" required autocomplete="username" class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="admin">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Password</label>
+                <input type="password" id="adminPassword" required autocomplete="current-password" class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="••••••••">
+            </div>
+            <p id="adminLoginError" class="text-error text-xs hidden"></p>
+            <button type="submit" class="w-full kinetic-gradient text-on-primary font-headline font-black uppercase tracking-wider px-6 py-3.5 rounded-sm sports-skew shadow-[0_0_20px_rgba(129,236,255,0.3)] hover:scale-105 transition-all">
+                <span class="sports-skew-inner block">SIGN IN</span>
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- Add Photo Modal -->
+<div id="addPhotoModal" class="fixed inset-0 z-[110] flex items-center justify-center bg-black/90 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 p-4">
+    <div class="relative w-full max-w-md bg-[#08121a] rounded-xl border border-primary/30 shadow-[0_0_50px_rgba(0,227,253,0.2)] p-8 max-h-[92vh] overflow-y-auto">
+        <button id="closeAddPhotoBtn" class="absolute top-4 right-4 text-white/70 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <div class="text-center mb-6">
+            <h3 class="font-headline font-black italic text-2xl text-white uppercase tracking-tighter">ADD PHOTO</h3>
+            <p class="text-on-surface-variant text-xs mt-1">Upload a new photo and assign it to an album.</p>
+        </div>
+        <form id="addPhotoForm" class="space-y-4">
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Photo File</label>
+                <input type="file" id="photoFileInput" accept="image/*" required class="w-full text-xs text-on-surface-variant file:mr-4 file:py-2 file:px-4 file:rounded-sm file:border file:border-primary/40 file:text-xs file:font-headline file:font-bold file:uppercase file:bg-primary/10 file:text-primary hover:file:bg-primary/20 cursor-pointer">
+                <div id="photoPreviewBox" class="hidden mt-3 rounded-lg overflow-hidden border border-primary/20 aspect-[4/3] bg-[#040a0f]">
+                    <img id="photoPreviewImg" src="" alt="Preview" class="w-full h-full object-cover object-top">
+                </div>
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Title / Caption</label>
+                <input type="text" id="photoTitleInput" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="e.g. Regional Championship 2026">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Album</label>
+                <select id="photoAlbumSelect" class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors"></select>
+                <input type="text" id="photoNewAlbumInput" class="hidden mt-2 w-full bg-[#040a0f] border border-primary/40 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="Enter new album name...">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Date</label>
+                <input type="date" id="photoDateInput" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors">
+            </div>
+            <p id="addPhotoError" class="text-error text-xs hidden"></p>
+            <button type="submit" id="submitAddPhotoBtn" class="w-full kinetic-gradient text-on-primary font-headline font-black uppercase tracking-wider px-6 py-3.5 rounded-sm sports-skew shadow-[0_0_20px_rgba(129,236,255,0.3)] hover:scale-105 transition-all">
+                <span class="sports-skew-inner block">UPLOAD TO GALLERY</span>
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- Photo Lightbox Modal -->
+<div id="photoLightboxModal" class="fixed inset-0 z-[120] flex items-center justify-center bg-black/95 backdrop-blur-md hidden opacity-0 transition-opacity duration-300 p-4">
+    <button id="closeLightboxBtn" class="absolute top-4 right-4 text-white/80 hover:text-primary bg-black/60 p-2 rounded-full transition-colors">
+        <span class="material-symbols-outlined text-2xl">close</span>
+    </button>
+    <div class="max-w-5xl w-full flex flex-col items-center">
+        <img id="lightboxImg" src="" alt="" class="max-h-[78vh] w-auto rounded-xl border border-primary/30 shadow-[0_0_40px_rgba(0,227,253,0.15)] object-contain">
+        <div class="mt-4 text-center">
+            <h4 id="lightboxTitle" class="font-headline text-lg font-bold text-white uppercase tracking-wider"></h4>
+            <p id="lightboxMeta" class="text-xs text-primary font-headline uppercase tracking-widest mt-1"></p>
+        </div>
+    </div>
+</div>
+
+<script>
+(function () {
+    const STORAGE_TOKEN_KEY = 'sjrt_gallery_token';
+    const STORAGE_USER_KEY = 'sjrt_gallery_user';
+    const STORAGE_LOCAL_PHOTOS_KEY = 'sjrt_gallery_local_photos';
+
+    let allPhotos = [];
+    let selectedAlbum = 'ALL';
+    let authToken = localStorage.getItem(STORAGE_TOKEN_KEY) || '';
+    let authUser = localStorage.getItem(STORAGE_USER_KEY) || '';
+    let apiAvailable = true;
+
+    const albumsContainer = document.getElementById('galleryAlbumsContainer');
+    const albumFilterBar = document.getElementById('albumFilterBar');
+    const adminLoginBtn = document.getElementById('adminLoginBtn');
+    const adminStatusBar = document.getElementById('adminStatusBar');
+    const adminUserLabel = document.getElementById('adminUserLabel');
+    const adminLogoutBtn = document.getElementById('adminLogoutBtn');
+    const openAddPhotoBtn = document.getElementById('openAddPhotoBtn');
+    const exportGalleryJsonBtn = document.getElementById('exportGalleryJsonBtn');
+
+    const adminLoginModal = document.getElementById('adminLoginModal');
+    const closeAdminLoginBtn = document.getElementById('closeAdminLoginBtn');
+    const adminLoginForm = document.getElementById('adminLoginForm');
+    const adminLoginError = document.getElementById('adminLoginError');
+
+    const addPhotoModal = document.getElementById('addPhotoModal');
+    const closeAddPhotoBtn = document.getElementById('closeAddPhotoBtn');
+    const addPhotoForm = document.getElementById('addPhotoForm');
+    const photoFileInput = document.getElementById('photoFileInput');
+    const photoPreviewBox = document.getElementById('photoPreviewBox');
+    const photoPreviewImg = document.getElementById('photoPreviewImg');
+    const photoTitleInput = document.getElementById('photoTitleInput');
+    const photoAlbumSelect = document.getElementById('photoAlbumSelect');
+    const photoNewAlbumInput = document.getElementById('photoNewAlbumInput');
+    const photoDateInput = document.getElementById('photoDateInput');
+    const addPhotoError = document.getElementById('addPhotoError');
+    const submitAddPhotoBtn = document.getElementById('submitAddPhotoBtn');
+
+    const lightboxModal = document.getElementById('photoLightboxModal');
+    const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxMeta = document.getElementById('lightboxMeta');
+
+    function showModal(el) {
+        el.classList.remove('hidden');
+        setTimeout(() => el.classList.remove('opacity-0'), 10);
+    }
+
+    function hideModal(el) {
+        el.classList.add('opacity-0');
+        setTimeout(() => el.classList.add('hidden'), 300);
+    }
+
+    function sortPhotosDesc(photos) {
+        return [...photos].sort((a, b) => {
+            const dateCmp = String(b.date || '').localeCompare(String(a.date || ''));
+            if (dateCmp !== 0) return dateCmp;
+            return (b.createdAt || 0) - (a.createdAt || 0);
+        });
+    }
+
+    function groupPhotosByAlbumDesc(photos) {
+        const sorted = sortPhotosDesc(photos);
+        const groupsMap = new Map();
+        for (const photo of sorted) {
+            const albumName = (photo.album || 'General').trim();
+            if (!groupsMap.has(albumName)) {
+                groupsMap.set(albumName, {
+                    name: albumName,
+                    latestDate: photo.date || '',
+                    latestCreatedAt: photo.createdAt || 0,
+                    photos: []
+                });
+            }
+            groupsMap.get(albumName).photos.push(photo);
+        }
+        return Array.from(groupsMap.values()).sort((a, b) => {
+            const dateCmp = String(b.latestDate).localeCompare(String(a.latestDate));
+            if (dateCmp !== 0) return dateCmp;
+            return b.latestCreatedAt - a.latestCreatedAt;
+        });
+    }
+
+    function formatDisplayDate(dateStr) {
+        if (!dateStr) return '';
+        const parts = dateStr.split('-');
+        if (parts.length !== 3) return dateStr;
+        const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        if (Number.isNaN(d.getTime())) return dateStr;
+        return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+    }
+
+    function escapeHtml(str) {
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function updateAuthUI() {
+        // Admin UI is now handled privately by admin-portal.js
+    }
+
+    function renderAlbumSelect(groups) {
+        const currentVal = photoAlbumSelect.value;
+        photoAlbumSelect.innerHTML = '';
+        for (const g of groups) {
+            const opt = document.createElement('option');
+            opt.value = g.name;
+            opt.textContent = g.name;
+            photoAlbumSelect.appendChild(opt);
+        }
+        const newOpt = document.createElement('option');
+        newOpt.value = '__NEW__';
+        newOpt.textContent = '+ Create New Album...';
+        photoAlbumSelect.appendChild(newOpt);
+
+        if (currentVal && Array.from(photoAlbumSelect.options).some(o => o.value === currentVal)) {
+            photoAlbumSelect.value = currentVal;
+        }
+        photoNewAlbumInput.classList.toggle('hidden', photoAlbumSelect.value !== '__NEW__');
+    }
+
+    function renderGallery() {
+        const groups = groupPhotosByAlbumDesc(allPhotos);
+        renderAlbumSelect(groups);
+
+        if (selectedAlbum !== 'ALL' && !groups.some(g => g.name === selectedAlbum)) {
+            selectedAlbum = 'ALL';
+        }
+
+        // Render Album filter pills
+        albumFilterBar.innerHTML = '';
+        const allBtn = document.createElement('button');
+        allBtn.className = `px-4 py-1.5 rounded-full font-headline text-xs uppercase tracking-wider font-bold transition-all ${selectedAlbum === 'ALL' ? 'bg-primary text-on-primary shadow-[0_0_15px_rgba(129,236,255,0.4)]' : 'bg-surface-container text-on-surface-variant border border-primary/20 hover:border-primary/50 hover:text-primary'}`;
+        allBtn.textContent = `All Albums (${allPhotos.length})`;
+        allBtn.addEventListener('click', () => {
+            selectedAlbum = 'ALL';
+            renderGallery();
+        });
+        albumFilterBar.appendChild(allBtn);
+
+        for (const group of groups) {
+            const btn = document.createElement('button');
+            const active = selectedAlbum === group.name;
+            btn.className = `px-4 py-1.5 rounded-full font-headline text-xs uppercase tracking-wider font-bold transition-all ${active ? 'bg-primary text-on-primary shadow-[0_0_15px_rgba(129,236,255,0.4)]' : 'bg-surface-container text-on-surface-variant border border-primary/20 hover:border-primary/50 hover:text-primary'}`;
+            btn.textContent = `${group.name} (${group.photos.length})`;
+            btn.addEventListener('click', () => {
+                selectedAlbum = group.name;
+                renderGallery();
+            });
+            albumFilterBar.appendChild(btn);
+        }
+
+        const visibleGroups = selectedAlbum === 'ALL' ? groups : groups.filter(g => g.name === selectedAlbum);
+        if (visibleGroups.length === 0) {
+            albumsContainer.innerHTML = '<div class="text-center py-16 text-on-surface-variant font-headline text-sm uppercase tracking-widest border border-dashed border-primary/20 rounded-xl">No photos in this album yet.</div>';
+            return;
+        }
+
+        albumsContainer.innerHTML = '';
+        const isLoggedIn = Boolean(authToken);
+
+        for (const group of visibleGroups) {
+            const section = document.createElement('div');
+            section.className = 'space-y-6';
+
+            const header = document.createElement('div');
+            header.className = 'flex flex-wrap items-center justify-between gap-2 border-l-4 border-primary pl-4';
+            header.innerHTML = `
+                <div>
+                    <h3 class="font-headline text-xl md:text-2xl font-black uppercase tracking-tight text-white">${escapeHtml(group.name)}</h3>
+                    <p class="text-xs font-headline uppercase tracking-widest text-on-surface-variant mt-0.5">${group.photos.length} ${group.photos.length === 1 ? 'Photo' : 'Photos'} &bull; Latest: ${escapeHtml(formatDisplayDate(group.latestDate))}</p>
+                </div>
+            `;
+            section.appendChild(header);
+
+            const grid = document.createElement('div');
+            grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6';
+
+            for (const photo of group.photos) {
+                const card = document.createElement('div');
+                card.className = 'group relative overflow-hidden rounded-xl border border-primary/20 bg-[#0c1722] aspect-[4/3] cursor-pointer';
+
+                const img = document.createElement('img');
+                img.src = photo.src;
+                img.alt = photo.title || 'SJRT Performance';
+                img.loading = 'lazy';
+                img.className = 'w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110';
+                card.appendChild(img);
+
+                const overlay = document.createElement('div');
+                overlay.className = 'absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4';
+                overlay.innerHTML = `
+                    <span class="font-headline text-xs uppercase tracking-wider text-primary font-bold">${escapeHtml(photo.title || 'SJRT Performance')}</span>
+                    <span class="font-body text-[11px] text-white/75 mt-0.5">${escapeHtml(formatDisplayDate(photo.date))}</span>
+                `;
+                card.appendChild(overlay);
+
+                card.addEventListener('click', (e) => {
+                    if (e.target.closest('.delete-photo-btn')) return;
+                    lightboxImg.src = photo.src;
+                    lightboxImg.alt = photo.title || '';
+                    lightboxTitle.textContent = photo.title || '';
+                    lightboxMeta.textContent = `${photo.album || 'General'} • ${formatDisplayDate(photo.date)}`;
+                    showModal(lightboxModal);
+                });
+
+                if (isLoggedIn) {
+                    const delBtn = document.createElement('button');
+                    delBtn.type = 'button';
+                    delBtn.title = 'Remove photo';
+                    delBtn.className = 'delete-photo-btn absolute top-3 right-3 z-20 bg-black/80 hover:bg-error text-white p-2 rounded-full border border-error/50 transition-all shadow-lg';
+                    delBtn.innerHTML = '<span class="material-symbols-outlined text-base block">delete</span>';
+                    delBtn.addEventListener('click', async (e) => {
+                        e.stopPropagation();
+                        if (!confirm(`Remove "${photo.title}" from ${photo.album}?`)) return;
+                        if (window.sjrtAdmin) await window.sjrtAdmin.deletePhoto(photo.id);
+                    });
+                    card.appendChild(delBtn);
+                }
+
+                grid.appendChild(card);
+            }
+
+            section.appendChild(grid);
+            albumsContainer.appendChild(section);
+        }
+    }
+
+    async function loadGallery() {
+        try {
+            const res = await fetch('/api/gallery', { cache: 'no-store' });
+            if (res.ok) {
+                const data = await res.json();
+                allPhotos = data.photos || [];
+                apiAvailable = true;
+                renderGallery();
+                return;
+            }
+        } catch (_) {}
+
+        // Fallback for static hosting without gallery_server.py
+        apiAvailable = false;
+        const localSaved = localStorage.getItem(STORAGE_LOCAL_PHOTOS_KEY);
+        if (localSaved) {
+            try {
+                allPhotos = JSON.parse(localSaved);
+                renderGallery();
+                return;
+            } catch (_) {}
+        }
+        for (const path of ['./gallery-data.json', '/files/theme/assets/gallery-data.json']) {
+            try {
+                const res = await fetch(path, { cache: 'no-store' });
+                if (res.ok) {
+                    const data = await res.json();
+                    allPhotos = data.photos || [];
+                    break;
+                }
+            } catch (_) {}
+        }
+        renderGallery();
+    }
+
+    async function verifySession() {
+        if (!authToken) {
+            updateAuthUI();
+            return;
+        }
+        try {
+            const res = await fetch('/api/auth/status', {
+                headers: { 'Authorization': `Bearer ${authToken}` }
+            });
+            if (res.ok) {
+                const data = await res.json();
+                if (!data.authenticated) {
+                    authToken = '';
+                    authUser = '';
+                    localStorage.removeItem(STORAGE_TOKEN_KEY);
+                    localStorage.removeItem(STORAGE_USER_KEY);
+                }
+            }
+        } catch (_) {}
+        updateAuthUI();
+    }
+
+    async function deletePhoto(id) {
+        if (apiAvailable) {
+            const res = await fetch('/api/gallery/delete', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${authToken}`
+                },
+                body: JSON.stringify({ id })
+            });
+            if (res.status === 401) {
+                alert('Session expired. Please sign in again.');
+                logoutLocal();
+                return;
+            }
+            if (!res.ok) {
+                const err = await res.json().catch(() => ({}));
+                alert(err.error || 'Could not remove photo.');
+                return;
+            }
+            const data = await res.json();
+            allPhotos = data.photos || [];
+        } else {
+            allPhotos = allPhotos.filter(p => p.id !== id);
+            localStorage.setItem(STORAGE_LOCAL_PHOTOS_KEY, JSON.stringify(allPhotos));
+        }
+        renderGallery();
+    }
+
+    function logoutLocal() {
+        authToken = '';
+        authUser = '';
+        localStorage.removeItem(STORAGE_TOKEN_KEY);
+        localStorage.removeItem(STORAGE_USER_KEY);
+        updateAuthUI();
+        renderGallery();
+    }
+
+    if (adminLoginBtn) adminLoginBtn.addEventListener('click', () => {
+        adminLoginError.classList.add('hidden');
+        showModal(adminLoginModal);
+    });
+    closeAdminLoginBtn.addEventListener('click', () => hideModal(adminLoginModal));
+    adminLoginModal.addEventListener('click', (e) => {
+        if (e.target === adminLoginModal) hideModal(adminLoginModal);
+    });
+
+    adminLoginForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        adminLoginError.classList.add('hidden');
+        const username = document.getElementById('adminUsername').value.trim();
+        const password = document.getElementById('adminPassword').value;
+
+        if (apiAvailable) {
+            try {
+                const res = await fetch('/api/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username, password })
+                });
+                const data = await res.json().catch(() => ({}));
+                if (!res.ok) {
+                    adminLoginError.textContent = data.error || 'Invalid credentials.';
+                    adminLoginError.classList.remove('hidden');
+                    return;
+                }
+                authToken = data.token;
+                authUser = data.user || username;
+            } catch (_) {
+                adminLoginError.textContent = 'Server unreachable.';
+                adminLoginError.classList.remove('hidden');
+                return;
+            }
+        } else {
+            if (username === 'admin' && password === 'sjrt2026') {
+                authToken = 'local-preview-token';
+                authUser = 'admin';
+            } else {
+                adminLoginError.textContent = 'Invalid credentials.';
+                adminLoginError.classList.remove('hidden');
+                return;
+            }
+        }
+
+        localStorage.setItem(STORAGE_TOKEN_KEY, authToken);
+        localStorage.setItem(STORAGE_USER_KEY, authUser);
+        adminLoginForm.reset();
+        hideModal(adminLoginModal);
+        updateAuthUI();
+        renderGallery();
+    });
+
+    if (adminLogoutBtn) adminLogoutBtn.addEventListener('click', async () => {
+        if (apiAvailable && authToken) {
+            fetch('/api/logout', {
+                method: 'POST',
+                headers: { 'Authorization': `Bearer ${authToken}` }
+            }).catch(() => {});
+        }
+        logoutLocal();
+    });
+
+    if (openAddPhotoBtn) openAddPhotoBtn.addEventListener('click', () => {
+        addPhotoForm.reset();
+        photoPreviewBox.classList.add('hidden');
+        photoPreviewImg.src = '';
+        addPhotoError.classList.add('hidden');
+        photoDateInput.value = new Date().toISOString().split('T')[0];
+        photoNewAlbumInput.classList.toggle('hidden', photoAlbumSelect.value !== '__NEW__');
+        showModal(addPhotoModal);
+    });
+    closeAddPhotoBtn.addEventListener('click', () => hideModal(addPhotoModal));
+    addPhotoModal.addEventListener('click', (e) => {
+        if (e.target === addPhotoModal) hideModal(addPhotoModal);
+    });
+
+    photoAlbumSelect.addEventListener('change', () => {
+        photoNewAlbumInput.classList.toggle('hidden', photoAlbumSelect.value !== '__NEW__');
+        if (photoAlbumSelect.value === '__NEW__') {
+            photoNewAlbumInput.focus();
+        }
+    });
+
+    let selectedImageDataUrl = '';
+    photoFileInput.addEventListener('change', () => {
+        const file = photoFileInput.files && photoFileInput.files[0];
+        if (!file) {
+            selectedImageDataUrl = '';
+            photoPreviewBox.classList.add('hidden');
+            return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => {
+            selectedImageDataUrl = reader.result;
+            photoPreviewImg.src = selectedImageDataUrl;
+            photoPreviewBox.classList.remove('hidden');
+        };
+        reader.readAsDataURL(file);
+    });
+
+    addPhotoForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        addPhotoError.classList.add('hidden');
+
+        const file = photoFileInput.files && photoFileInput.files[0];
+        if (!file || !selectedImageDataUrl) {
+            addPhotoError.textContent = 'Please select an image file.';
+            addPhotoError.classList.remove('hidden');
+            return;
+        }
+
+        const album = photoAlbumSelect.value === '__NEW__'
+            ? photoNewAlbumInput.value.trim()
+            : photoAlbumSelect.value;
+
+        if (!album) {
+            addPhotoError.textContent = 'Please enter an album name.';
+            addPhotoError.classList.remove('hidden');
+            return;
+        }
+
+        const title = photoTitleInput.value.trim();
+        const date = photoDateInput.value;
+
+        submitAddPhotoBtn.disabled = true;
+        try {
+            if (apiAvailable) {
+                const res = await fetch('/api/gallery/add', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${authToken}`
+                    },
+                    body: JSON.stringify({
+                        title,
+                        album,
+                        date,
+                        filename: file.name,
+                        imageData: selectedImageDataUrl
+                    })
+                });
+                if (res.status === 401) {
+                    addPhotoError.textContent = 'Session expired. Please sign in again.';
+                    addPhotoError.classList.remove('hidden');
+                    logoutLocal();
+                    return;
+                }
+                const data = await res.json().catch(() => ({}));
+                if (!res.ok) {
+                    addPhotoError.textContent = data.error || 'Failed to upload photo.';
+                    addPhotoError.classList.remove('hidden');
+                    return;
+                }
+                allPhotos = data.photos || [];
+            } else {
+                const compressedSrc = await compressImageDataUrl(selectedImageDataUrl);
+                const newPhoto = {
+                    id: `local-${Date.now()}`,
+                    src: compressedSrc,
+                    title,
+                    album,
+                    date,
+                    createdAt: Date.now()
+                };
+                allPhotos = sortPhotosDesc([newPhoto, ...allPhotos]);
+                try {
+                    localStorage.setItem(STORAGE_LOCAL_PHOTOS_KEY, JSON.stringify(allPhotos));
+                } catch (err) {
+                    addPhotoError.textContent = 'Browser storage is full. Export JSON or remove older local photos.';
+                    addPhotoError.classList.remove('hidden');
+                    return;
+                }
+            }
+            selectedAlbum = 'ALL';
+            hideModal(addPhotoModal);
+            renderGallery();
+        } finally {
+            submitAddPhotoBtn.disabled = false;
+        }
+    });
+
+    function compressImageDataUrl(dataUrl, maxWidth = 1200, quality = 0.82) {
+        return new Promise((resolve) => {
+            const img = new Image();
+            img.onload = () => {
+                let width = img.width;
+                let height = img.height;
+                if (width > maxWidth) {
+                    height = Math.round((height * maxWidth) / width);
+                    width = maxWidth;
+                }
+                const canvas = document.createElement('canvas');
+                canvas.width = width;
+                canvas.height = height;
+                const ctx = canvas.getContext('2d');
+                ctx.drawImage(img, 0, 0, width, height);
+                resolve(canvas.toDataURL('image/jpeg', quality));
+            };
+            img.onerror = () => resolve(dataUrl);
+            img.src = dataUrl;
+        });
+    }
+
+    if (exportGalleryJsonBtn) exportGalleryJsonBtn.addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify({ photos: sortPhotosDesc(allPhotos) }, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'gallery-data.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+    });
+
+    closeLightboxBtn.addEventListener('click', () => hideModal(lightboxModal));
+    lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) hideModal(lightboxModal);
+    });
+
+    window.sjrtGallery = {
+        setPhotos(photos, loggedIn) {
+            allPhotos = photos || [];
+            authToken = loggedIn ? (localStorage.getItem(STORAGE_TOKEN_KEY) || 'active') : '';
+            renderGallery();
+        }
+    };
+
+    verifySession().then(loadGallery);
+})();
+</script>
+<script src="./nav-jump-rope.js"></script>
+<script src="./admin-portal.js"></script>
 </body></html>

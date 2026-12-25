@@ -1,0 +1,154 @@
+{
+  "photos": [
+    {
+      "id": "perf-12",
+      "src": "./Galeria/performance/perf-12.jpg",
+      "title": "Winter Showcase",
+      "album": "Fall & Winter 2023",
+      "date": "2023-12-10",
+      "createdAt": 1702166400000
+    },
+    {
+      "id": "perf-11",
+      "src": "./Galeria/performance/perf-11.jpg",
+      "title": "Fall Showcase",
+      "album": "Fall & Winter 2023",
+      "date": "2023-10-20",
+      "createdAt": 1697760000000
+    },
+    {
+      "id": "perf-10",
+      "src": "./Galeria/performance/perf-10.jpg",
+      "title": "Double Dutch Precision",
+      "album": "Community Showcases",
+      "date": "2023-10-05",
+      "createdAt": 1696464000000
+    },
+    {
+      "id": "perf-09",
+      "src": "./Galeria/performance/perf-09.jpeg",
+      "title": "American Heart Routine",
+      "album": "Community Showcases",
+      "date": "2023-09-25",
+      "createdAt": 1695600000000
+    },
+    {
+      "id": "perf-08",
+      "src": "./Galeria/performance/perf-08.jpeg",
+      "title": "Audience Participation",
+      "album": "Community Showcases",
+      "date": "2023-09-10",
+      "createdAt": 1694304000000
+    },
+    {
+      "id": "perf-07",
+      "src": "./Galeria/performance/perf-07.jpg",
+      "title": "Season Kickoff",
+      "album": "2023 Performances",
+      "date": "2023-08-15",
+      "createdAt": 1692057600000
+    },
+    {
+      "id": "perf-06",
+      "src": "./Galeria/performance/perf-06.jpg",
+      "title": "Downes Showcase",
+      "album": "2023 Performances",
+      "date": "2023-07-20",
+      "createdAt": 1689811200000
+    },
+    {
+      "id": "perf-05",
+      "src": "./Galeria/performance/perf-05.jpg",
+      "title": "Team Group Photo",
+      "album": "Party on the Avenues 2023",
+      "date": "2023-06-13",
+      "createdAt": 1686614400000
+    },
+    {
+      "id": "perf-04",
+      "src": "./Galeria/performance/perf-04.jpg",
+      "title": "Avenues Showcase",
+      "album": "Party on the Avenues 2023",
+      "date": "2023-06-12",
+      "createdAt": 1686528000000
+    },
+    {
+      "id": "perf-03",
+      "src": "./Galeria/performance/perf-03.jpg",
+      "title": "Traveling Routine",
+      "album": "Party on the Avenues 2023",
+      "date": "2023-06-11",
+      "createdAt": 1686441600000
+    },
+    {
+      "id": "perf-02",
+      "src": "./Galeria/performance/perf-02.jpg",
+      "title": "Party on the Avenues",
+      "album": "Party on the Avenues 2023",
+      "date": "2023-06-10",
+      "createdAt": 1686355200000
+    },
+    {
+      "id": "perf-01",
+      "src": "./Galeria/performance/perf-01.jpg",
+      "title": "Touch-A-Truck Double Dutch",
+      "album": "2023 Performances",
+      "date": "2023-05-15",
+      "createdAt": 1684108800000
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-1",
+      "src": "./Galeria/videos/1.mp4",
+      "title": "1"
+    },
+    {
+      "id": "vid-2",
+      "src": "./Galeria/videos/PXL_20260613_190137699~2.mp4",
+      "title": "PXL_20260613_19"
+    },
+    {
+      "id": "vid-3",
+      "src": "./Galeria/videos/WhatsApp Video 2026-07-29 at 2.48.17 PM.mp4",
+      "title": "Performance 1"
+    },
+    {
+      "id": "vid-4",
+      "src": "./Galeria/videos/WhatsApp Video 2026-07-29 at 2.49.04 PM.mp4",
+      "title": "Performance 2"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "day": "12",
+      "month": "OCT",
+      "category": "WORKSHOP DIVISION",
+      "title": "RVA Velocity Power Clinic",
+      "location": "Main Street Station, Richmond",
+      "time": "10:00 AM - 2:00 PM",
+      "cta": "REGISTER NOW"
+    },
+    {
+      "id": "evt-2",
+      "day": "28",
+      "month": "OCT",
+      "category": "PRO SHOWCASE",
+      "title": "Neon Speed Night Showdown",
+      "location": "Canal Walk Performance Stage",
+      "time": "7:00 PM - 9:00 PM",
+      "cta": "GET TICKETS"
+    },
+    {
+      "id": "evt-3",
+      "day": "05",
+      "month": "NOV",
+      "category": "TRYOUTS 2024",
+      "title": "National Team Tryouts",
+      "location": "Richmond Athletic Complex",
+      "time": "9:00 AM - 12:00 PM",
+      "cta": "APPLY NOW"
+    }
+  ]
+}

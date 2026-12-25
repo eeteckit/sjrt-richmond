@@ -1,0 +1,295 @@
+/* SJRT Richmond — Logo-Matched Palette (Deep Black, Turquoise Blue & Silver-Slate on Warm Ivory) */
+
+:root {
+    --sjrt-bg: #fbf7f0;
+    --sjrt-bg-soft: #f3ece0;
+    --sjrt-surface: #fffdf9;
+    --sjrt-surface-alt: #f5efe4;
+    --sjrt-text: #0f1419;        /* Deep black from logo letters & triangle centers */
+    --sjrt-text-muted: #4b5763;  /* Silver-slate from logo trim */
+    --sjrt-accent: #0891b2;      /* Logo vibrant turquoise blue */
+    --sjrt-accent-bright: #0ea5b7;
+    --sjrt-accent-cyan: #06748f;
+    --sjrt-border: rgba(8, 145, 178, 0.25);
+    --sjrt-border-strong: rgba(8, 145, 178, 0.48);
+}
+
+html,
+body {
+    background: linear-gradient(180deg, #fbf7f0 0%, #f5efe3 55%, #efe7d8 100%) !important;
+    background-attachment: fixed !important;
+    color: var(--sjrt-text) !important;
+}
+
+/* Logo-Matched Turquoise Gradient & Glow */
+.kinetic-gradient {
+    background: linear-gradient(135deg, #0ea5b7 0%, #0b7488 100%) !important;
+    color: #fffdf9 !important;
+}
+
+.neon-glow-text {
+    color: #0891b2 !important;
+    text-shadow: 0 2px 16px rgba(14, 165, 183, 0.25), 0 0 22px rgba(8, 145, 178, 0.12) !important;
+}
+
+/* Transparent Rebuilt Logo — Zero Black Box */
+nav a[aria-label="SJRT Richmond Home"] img {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+    filter: drop-shadow(0 6px 14px rgba(15, 20, 25, 0.16)) !important;
+}
+
+/* Warm Navigation Bar & Mobile Drawer */
+nav.sticky {
+    background-color: rgba(251, 247, 240, 0.95) !important;
+    border-bottom-color: var(--sjrt-border) !important;
+    box-shadow: 0 4px 20px rgba(15, 20, 25, 0.06) !important;
+}
+
+#mobileMenu {
+    background-color: #fbf7f0 !important;
+    border-right-color: var(--sjrt-border) !important;
+    box-shadow: 5px 0 25px rgba(15, 20, 25, 0.14) !important;
+}
+
+#mobileMenuOverlay {
+    background-color: rgba(15, 20, 25, 0.35) !important;
+}
+
+#mobileMenu a,
+#closeMobileMenuBtn,
+#mobileMenuBtn {
+    color: var(--sjrt-text) !important;
+}
+
+#mobileMenu a:hover {
+    color: var(--sjrt-accent) !important;
+    background-color: rgba(8, 145, 178, 0.08) !important;
+}
+
+/* Typography Matched to Logo Colors (Black + Silver-Slate + Turquoise) */
+.text-white,
+.text-on-surface,
+.text-on-background {
+    color: var(--sjrt-text) !important;
+}
+
+.text-on-surface-variant,
+.text-white\/70,
+.text-white\/80 {
+    color: var(--sjrt-text-muted) !important;
+}
+
+.text-primary,
+.text-tertiary {
+    color: var(--sjrt-accent) !important;
+}
+
+.text-on-primary {
+    color: #fffdf9 !important;
+}
+
+.hover\:text-primary:hover {
+    color: var(--sjrt-accent-cyan) !important;
+}
+
+/* Borders & Accents Matched to Logo Palette */
+.border-primary {
+    border-color: var(--sjrt-accent) !important;
+}
+
+.border-primary\/10,
+.border-primary\/15,
+.border-primary\/20,
+.border-primary\/25,
+.border-primary\/30,
+.border-primary\/40,
+.border-primary\/50,
+.border-tertiary\/30,
+.border-outline-variant\/15 {
+    border-color: var(--sjrt-border) !important;
+}
+
+.hover\:border-primary:hover,
+.hover\:border-primary\/40:hover,
+.hover\:border-primary\/50:hover,
+.group:hover .group-hover\:border-primary {
+    border-color: var(--sjrt-accent) !important;
+}
+
+.bg-primary {
+    background-color: var(--sjrt-accent) !important;
+}
+
+.bg-primary\/10,
+.bg-tertiary\/10 {
+    background-color: rgba(8, 145, 178, 0.10) !important;
+}
+
+.bg-primary\/15 {
+    background-color: rgba(14, 165, 183, 0.15) !important;
+}
+
+.bg-primary\/20,
+.hover\:bg-primary\/10:hover,
+.hover\:bg-primary\/20:hover {
+    background-color: rgba(8, 145, 178, 0.18) !important;
+}
+
+.via-tertiary {
+    --tw-gradient-via: #0891b2 !important;
+}
+
+/* Eliminate ALL Dark / Black Boxes Across Every Page */
+.bg-background {
+    background-color: transparent !important;
+}
+
+.bg-\[\#040a0f\],
+.bg-\[\#040a0f\]\/90,
+.bg-\[\#06111a\],
+.bg-\[\#08121a\],
+.bg-\[\#08121a\]\/90,
+.bg-\[\#0b1622\],
+.bg-\[\#0b1a26\],
+.bg-\[\#0c1722\],
+.bg-\[\#0c1824\],
+.bg-\[\#04090e\],
+.bg-surface-container,
+.bg-surface-container-low,
+.bg-surface-container-high,
+.bg-surface-variant {
+    background-color: var(--sjrt-surface) !important;
+}
+
+.bg-\[\#08121a\],
+.bg-\[\#08121a\]\/90,
+.bg-\[\#0b1622\],
+.bg-\[\#0c1722\],
+.bg-surface-container-low {
+    box-shadow: 0 8px 26px rgba(15, 20, 25, 0.08) !important;
+}
+
+/* Date badges on Events page */
+.bg-\[\#050b11\] {
+    background-color: #f2ebe0 !important;
+}
+
+/* Events full section gradient */
+section#events,
+.bg-gradient-to-b.from-\[\#040a0f\] {
+    background: linear-gradient(180deg, #f8f2e7 0%, #fbf7f0 50%, #f5ede0 100%) !important;
+}
+
+/* Registration & CTA Card Gradient */
+.bg-gradient-to-br.from-\[\#0c1824\].to-\[\#04090e\] {
+    background: linear-gradient(135deg, #fffdf9 0%, #f4ede1 100%) !important;
+    box-shadow: 0 20px 50px rgba(15, 20, 25, 0.09) !important;
+}
+
+/* Hero atmospheric tint */
+.bg-gradient-to-tr.from-\[\#040a0f\]\/40 {
+    background: linear-gradient(135deg, rgba(14, 165, 183, 0.06) 0%, rgba(251, 247, 240, 0.25) 55%, rgba(15, 20, 25, 0.04) 100%) !important;
+}
+
+/* Coach card photo bottom gradient */
+.bg-gradient-to-t.from-\[\#040a0f\] {
+    background: linear-gradient(to top, rgba(15, 20, 25, 0.42) 0%, transparent 55%) !important;
+}
+
+/* Photo card hover caption overlays */
+.bg-gradient-to-t.from-black\/80,
+.bg-gradient-to-t.from-black\/85 {
+    background: linear-gradient(to top, rgba(15, 20, 25, 0.86) 0%, rgba(15, 20, 25, 0.22) 55%, transparent 100%) !important;
+}
+
+/* Footer */
+footer.bg-surface-container-lowest,
+.bg-surface-container-lowest {
+    background-color: #efe7d8 !important;
+    box-shadow: none !important;
+}
+
+/* Form Inputs */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select {
+    background-color: #ffffff !important;
+    color: var(--sjrt-text) !important;
+    border-color: rgba(75, 87, 99, 0.30) !important;
+    box-shadow: none !important;
+}
+
+input::placeholder {
+    color: #8b95a0 !important;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--sjrt-accent) !important;
+    box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.16) !important;
+}
+
+/* Modal Backdrops */
+#videoModal,
+#adminLoginModal,
+#addPhotoModal,
+#photoLightboxModal {
+    background-color: rgba(15, 20, 25, 0.82) !important;
+}
+
+#videoModal .bg-black {
+    background-color: #141b22 !important;
+}
+
+#playlist-container .bg-black\/40 {
+    background-color: rgba(15, 20, 25, 0.48) !important;
+}
+
+#playlist-container .bg-black\/80 {
+    background-color: rgba(15, 20, 25, 0.86) !important;
+}
+
+.delete-photo-btn {
+    background-color: rgba(15, 20, 25, 0.88) !important;
+    color: #fffdf9 !important;
+    border-color: rgba(255, 113, 108, 0.65) !important;
+}
+
+.delete-photo-btn:hover {
+    background-color: #d7383b !important;
+}
+
+/* Keep crisp light text ONLY over dark photo/video overlays & lightbox */
+.group > .absolute .text-white,
+.group > .absolute .text-white\/75,
+#photoLightboxModal .text-white,
+#photoLightboxModal .text-white\/80,
+#playlist-container .text-white,
+#closeLightboxBtn {
+    color: #fffdf9 !important;
+}
+
+.group > .absolute .text-primary,
+#photoLightboxModal .text-primary {
+    color: #38e2ee !important;
+}
+
+#videoModal #closeModalBtn,
+#closeLightboxBtn {
+    background-color: rgba(15, 20, 25, 0.85) !important;
+    color: #fffdf9 !important;
+}
+
+nav .rope-shadow {
+    background: radial-gradient(ellipse at center, rgba(15, 20, 25, 0.30) 0%, rgba(15, 20, 25, 0) 75%) !important;
+}
