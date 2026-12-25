@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="SJRT Richmond - High Velocity Precision Jump Rope Team. Join the elite athletes of Richmond for performance and choreography."/>
+<title>SJRT Richmond | High Velocity Precision</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-dim": "#d4d4d4",
+                        "surface-container-low": "#111415",
+                        "primary-fixed": "#00e3fd",
+                        "tertiary-fixed": "#6db5ff",
+                        "inverse-primary": "#006976",
+                        "on-secondary-fixed-variant": "#5a5c5c",
+                        "on-primary": "#005762",
+                        "tertiary-fixed-dim": "#4aa8fd",
+                        "inverse-surface": "#f8f9fa",
+                        "on-surface-variant": "#a9abac",
+                        "on-background": "#e7e8e9",
+                        "tertiary-container": "#4aa8fd",
+                        "outline-variant": "#454849",
+                        "primary": "#81ecff",
+                        "surface-variant": "#222628",
+                        "on-primary-fixed": "#003840",
+                        "secondary-fixed": "#e2e2e2",
+                        "inverse-on-surface": "#535557",
+                        "error-container": "#9f0519",
+                        "on-tertiary-container": "#002745",
+                        "surface-bright": "#282d2e",
+                        "error": "#ff716c",
+                        "surface-tint": "#81ecff",
+                        "secondary": "#e2e2e2",
+                        "secondary-fixed-dim": "#d4d4d4",
+                        "surface-container-highest": "#222628",
+                        "primary-container": "#00e3fd",
+                        "tertiary": "#6db5ff",
+                        "on-secondary": "#505252",
+                        "on-tertiary-fixed-variant": "#003c65",
+                        "primary-fixed-dim": "#00d4ec",
+                        "on-primary-fixed-variant": "#005762",
+                        "surface": "#081017",
+                        "surface-dim": "#040a0f",
+                        "on-error": "#490006",
+                        "background": "#040a0f",
+                        "surface-container-lowest": "#020508",
+                        "primary-dim": "#00d4ec",
+                        "on-primary-container": "#004d57",
+                        "on-secondary-container": "#d0d0d0",
+                        "on-secondary-fixed": "#3e4040",
+                        "error-dim": "#d7383b",
+                        "on-error-container": "#ffa8a3",
+                        "on-surface": "#e7e8e9",
+                        "on-tertiary": "#003257",
+                        "on-tertiary-fixed": "#00192f",
+                        "outline": "#737677",
+                        "tertiary-dim": "#44a3f7",
+                        "secondary-container": "#454747",
+                        "surface-container": "#0c1722",
+                        "surface-container-high": "#101e2c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "md": "0.375rem",
+                        "lg": "0.4375rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Lexend"],
+                        "label": ["Lexend"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neon-glow-text {
+            text-shadow: 0 0 12px rgba(129, 236, 255, 0.6), 0 0 25px rgba(0, 227, 253, 0.3);
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #81ecff 0%, #00e3fd 100%);
+        }
+        .logo-fade {
+            mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 88%);
+            -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 88%);
+            filter: drop-shadow(0 0 25px rgba(0, 227, 253, 0.45));
+        }
+        .sports-skew {
+            transform: skewX(-12deg);
+        }
+        .sports-skew-inner {
+            transform: skewX(12deg);
+        }
+        .athletic-border {
+            border-image: linear-gradient(to right, #81ecff, transparent) 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<nav class="sticky top-0 z-50 bg-[#040a0f]/90 backdrop-blur-md border-b border-primary/20">
+<div class="max-w-7xl mx-auto px-4 md:px-6 h-20 flex items-center justify-between relative">
+<div class="flex items-center md:hidden z-30">
+<button id="mobileMenuBtn" class="text-white hover:text-primary transition-colors focus:outline-none">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+<div class="hidden md:flex items-center gap-6 font-headline text-xs lg:text-sm uppercase tracking-wider font-bold z-30">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="code.html">Home</a>
+<a class="text-primary border-b-2 border-primary pb-1 transition-all" href="about.html">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="events.html">Events</a>
+</div>
+<div class="hidden md:block"></div>
+<div class="flex items-center gap-4 z-30">
+<a class="hidden lg:inline-block text-on-surface-variant hover:text-primary transition-colors cursor-pointer font-headline text-xs uppercase tracking-wider font-bold" href="code.html#routines">Routines</a>
+<button id="navJoinBtn" class="bg-primary/10 hover:bg-primary/20 border border-primary/40 text-primary px-3 py-1.5 md:px-5 md:py-2.5 rounded-sm sports-skew transition-all font-headline font-bold text-[10px] md:text-xs uppercase tracking-widest flex items-center gap-1 md:gap-2">
+<span class="sports-skew-inner flex items-center gap-1 md:gap-1.5"><span class="material-symbols-outlined text-xs md:text-sm">bolt</span> <span class="hidden sm:inline">Join Team</span><span class="sm:hidden">Join</span></span>
+</button>
+</div>
+</div>
+</nav>
+<div id="mobileMenuOverlay" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-300"></div>
+<div id="mobileMenu" class="fixed top-0 left-0 bottom-0 w-[280px] sm:w-[320px] bg-[#06111a] border-r border-primary/20 z-50 transform -translate-x-full transition-transform duration-300 ease-out flex flex-col p-6 shadow-[5px_0_25px_rgba(0,0,0,0.5)] hidden">
+<div class="flex items-center justify-between border-b border-primary/20 pb-4 mb-6">
+<span class="font-headline font-bold text-primary uppercase tracking-wider text-sm">Menu</span>
+<button id="closeMobileMenuBtn" class="text-white/70 hover:text-primary p-2 transition-colors focus:outline-none">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-3 font-headline text-sm uppercase tracking-wider font-bold">
+<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="code.html">Home</a>
+<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="about.html">About Us</a>
+<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="coaches.html">Coaches</a>
+<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="gallery.html">Performance Gallery</a>
+<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="events.html">Events</a>
+<a class="text-white/80 hover:text-primary px-3 py-2.5 rounded" href="code.html#routines">Watch Routines</a>
+</div>
+</div>
+<!-- About Us Section -->
+<section class="py-24 max-w-7xl mx-auto px-6 border-b border-primary/10" id="about">
+<div class="mb-12">
+<span class="font-headline text-xs uppercase tracking-[0.25em] text-primary font-bold">Who We Are</span>
+<h2 class="font-headline text-3xl md:text-5xl font-black uppercase tracking-tight text-white mt-2">About <span class="text-primary neon-glow-text">Us</span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-[#0c1722] border border-primary/20 rounded-xl p-8 hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">flag</span>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-wider text-white mb-4">Team Goals</h3>
+<ul class="space-y-3 text-on-surface-variant text-sm leading-relaxed">
+<li>• The main goal of the Swingers Jump Rope Team is to generate enthusiasm for the sport of jump rope.</li>
+<li>• We promote jump rope as a heart-healthy, life-long fitness activity.</li>
+<li>• Improving performance and competition skills is also an important goal for our jumpers.</li>
+<li>• Parents are encouraged to participate.</li>
+</ul>
+</div>
+<div class="bg-[#0c1722] border border-primary/20 rounded-xl p-8 hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">leaderboard</span>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-wider text-white mb-4">Levels</h3>
+<ul class="space-y-3 text-on-surface-variant text-sm leading-relaxed">
+<li>• Three teams — Beginner, Junior, Senior.</li>
+<li>• All jumpers start on the Beginner team.</li>
+<li>• To jump with the team at performances, a jumper must know the following: <span class="text-white font-medium">Basic skills, American Heart Routine, Travel, Rapid Fire</span>.</li>
+</ul>
+</div>
+<div class="bg-[#0c1722] border border-primary/20 rounded-xl p-8 hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">directions_run</span>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-wider text-white mb-4">Family Involvement</h3>
+<ul class="space-y-3 text-on-surface-variant text-sm leading-relaxed">
+<li>• Parents are welcome to come to practice. Please feel free to jump in and help.</li>
+<li>• Siblings who are not members of the team will not be able to play in the gym during practice.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Practice & Joining Info Section -->
+<section class="py-24 max-w-7xl mx-auto px-6 border-t border-primary/10" id="join-info">
+<div class="mb-12">
+<span class="font-headline text-xs uppercase tracking-[0.25em] text-primary font-bold">Practice &amp; Membership</span>
+<h2 class="font-headline text-3xl md:text-5xl font-black uppercase tracking-tight text-white mt-2">Want To <span class="text-primary neon-glow-text">Join?</span></h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="bg-[#0c1722] border border-primary/20 rounded-xl p-8 hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">schedule</span>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-wider text-white mb-4">Practice Schedule &amp; Progression</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">The Swingers Jump Rope Team meets at an elementary school gymnasium in North Chesterfield County every Tuesday and Thursday during the school year (except holidays and school breaks) from 6:00 - 7:30 p.m. Some jumpers who qualify for Junior Olympics and other tournaments may practice into the summer months.</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">The SJRT travels many weekends for workshops, demonstrations or competitions. Most jumpers start on the Beginner team and progress to the Junior and Senior teams. Jumpers begin learning the basic moves and routines and continue learning progressively more difficult elements. While all jumpers are encouraged to do the best they can, competition is optional.</p>
+</div>
+<div class="bg-[#0c1722] border border-primary/20 rounded-xl p-8 hover:border-primary/50 transition-all flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">sports_gymnastics</span>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-wider text-white mb-4">Fees &amp; Parent Participation</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Fees of $250 are normally collected in mid-October, but it is possible to negotiate payments if necessary. We participate in several fund raisers during the year and encourage parent participation with the team to help with rope-turning, judging, treat nights, and various other team needs.</p>
+</div>
+<div class="pt-4 border-t border-primary/15 mt-4">
+<p class="text-sm text-white">Contact Coach Gail Kingrey (<a href="mailto:ccswngers@comcast.net" class="text-primary hover:underline font-medium">ccswngers@comcast.net</a>) if you have additional questions.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 relative overflow-hidden">
+<div class="max-w-5xl mx-auto px-6 text-center">
+<div class="p-12 md:p-20 rounded-2xl bg-gradient-to-br from-[#0c1824] to-[#04090e] border border-primary/30 relative overflow-hidden shadow-2xl">
+<div class="absolute top-0 right-0 w-80 h-80 bg-primary/10 blur-[100px] -mr-32 -mt-32"></div>
+<span class="inline-block px-3 py-1 bg-primary/10 border border-primary/40 sports-skew text-xs font-headline font-black text-primary uppercase tracking-widest mb-6">BECOME AN ATHLETE</span>
+<h2 class="font-headline text-5xl md:text-7xl font-black italic text-white mb-6 tracking-tighter">READY TO SWING?</h2>
+<p class="text-on-surface-variant text-lg mb-10 max-w-2xl mx-auto font-medium">
+                        Whether you're training for speed relays or freestyle tricks, join Richmond's high-velocity athletic family and push your limits.
+                    </p>
+<button id="ctaJoinBtn" class="kinetic-gradient text-on-primary font-headline font-black uppercase tracking-wider px-12 py-5 rounded-sm sports-skew shadow-[0_0_30px_rgba(129,236,255,0.4)] hover:scale-105 transition-all text-base">
+<span class="sports-skew-inner">JOIN THE MOVEMENT</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto border-t border-outline-variant/15 bg-surface-container-lowest">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="text-lg font-bold text-primary font-headline uppercase tracking-tighter">SJRT Richmond</div>
+<div class="font-body text-sm text-on-surface-variant">© 2024 SJRT Richmond. High Velocity Precision.</div>
+</div>
+<div class="flex gap-8 font-body text-sm">
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+</div>
+<div class="flex gap-4">
+<a class="p-2 bg-surface-container rounded-full text-on-surface-variant hover:text-primary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="p-2 bg-surface-container rounded-full text-on-surface-variant hover:text-primary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+
+<!-- Join Modal -->
+<div id="joinModal" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300">
+    <div class="relative w-full max-w-md mx-4 bg-[#08121a] rounded-xl border border-primary/30 shadow-[0_0_50px_rgba(0,227,253,0.2)] p-8 max-h-[95vh] overflow-y-auto">
+        <button id="closeJoinModalBtn" class="absolute top-4 right-4 z-10 text-white/70 hover:text-primary transition-colors flex items-center justify-center">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <div class="text-center mb-6">
+            <h3 class="font-headline font-black italic text-3xl text-white uppercase tracking-tighter mb-2">SQUAD REGISTRATION</h3>
+            <p class="text-on-surface-variant text-sm">Join the elite athletes of Richmond.</p>
+        </div>
+        <form id="joinForm" action="https://formsubmit.co/ccswngers@comcast.net" method="POST" class="space-y-4" onsubmit="return validateJoinCaptcha(event);">
+            <input type="hidden" name="_subject" value="New SJRT Team Registration">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Full Name</label>
+                <input type="text" name="full_name" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="e.g. Marcus Vance">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Email</label>
+                <input type="email" name="email" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="athlete@example.com">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Phone Number</label>
+                <input type="tel" name="phone" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="(555) 123-4567">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Address</label>
+                <input type="text" name="address" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="Street, City, State, ZIP">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Experience Level</label>
+                <select name="experience_level" class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors appearance-none">
+                    <option>Beginner (Fundamentals)</option>
+                    <option>Intermediate (Double Unders)</option>
+                    <option>Advanced (Performance)</option>
+                    <option>Pro (Elite)</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase tracking-widest mb-1">Human Verification: <span id="captchaQuestion" class="text-white"></span></label>
+                <input type="number" id="captchaInput" required class="w-full bg-[#040a0f] border border-primary/20 text-white px-4 py-3 rounded focus:outline-none focus:border-primary transition-colors" placeholder="Enter answer">
+                <p id="captchaError" class="text-error text-xs mt-1 hidden">Incorrect answer. Please try again.</p>
+            </div>
+            <button type="submit" class="w-full mt-4 kinetic-gradient text-on-primary font-headline font-black uppercase tracking-wider px-6 py-4 rounded-sm sports-skew shadow-[0_0_20px_rgba(129,236,255,0.3)] hover:scale-105 transition-all">
+                <span class="sports-skew-inner block">SUBMIT APPLICATION</span>
+            </button>
+        </form>
+        <script>
+            let captchaAnswer = 0;
+            function generateCaptcha() {
+                const a = Math.floor(Math.random() * 9) + 1;
+                const b = Math.floor(Math.random() * 9) + 1;
+                captchaAnswer = a + b;
+                const q = document.getElementById('captchaQuestion');
+                if (q) q.textContent = a + ' + ' + b + ' = ?';
+            }
+            generateCaptcha();
+            function validateJoinCaptcha(e) {
+                const val = parseInt(document.getElementById('captchaInput').value, 10);
+                const err = document.getElementById('captchaError');
+                if (val !== captchaAnswer) {
+                    e.preventDefault();
+                    err.classList.remove('hidden');
+                    generateCaptcha();
+                    return false;
+                }
+                err.classList.add('hidden');
+                return true;
+            }
+        </script>
+    </div>
+</div>
+
+<!-- Video Modal -->
+<div id="videoModal" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 p-2 sm:p-4 overflow-y-auto">
+    <div class="relative w-full max-w-5xl max-h-[92vh] flex flex-col bg-[#08121a] rounded-xl overflow-hidden border border-primary/30 shadow-[0_0_50px_rgba(0,227,253,0.2)]">
+        <button id="closeModalBtn" class="absolute top-3 right-3 z-10 text-white/70 hover:text-primary bg-black/60 p-2 rounded-full transition-colors flex items-center justify-center">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <div class="w-full bg-black relative flex items-center justify-center flex-1 min-h-0">
+            <video id="routineVideo" class="w-full max-h-[65vh] sm:max-h-[72vh] object-contain" controls playsinline>
+                <source src="./Galeria/videos/1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="bg-[#0b1a26] p-4 flex gap-4 overflow-x-auto border-t border-primary/30 items-center" id="playlist-container">
+            <span class="text-primary font-headline font-black text-xs uppercase tracking-widest mr-2">Playlist:</span>
+            <!-- DYNAMIC_PLAYLIST_START -->
+            <button onclick="changeVideo('./Galeria/videos/1.mp4')" class="flex-shrink-0 w-32 h-20 bg-surface-variant rounded border-2 border-primary/50 hover:border-primary overflow-hidden relative group transition-all">
+                <div class="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-primary/20 transition-all">
+                    <span class="material-symbols-outlined text-white drop-shadow-md">play_arrow</span>
+                </div>
+                <span class="absolute bottom-1.5 left-1.5 text-[10px] text-white font-bold bg-black/80 px-1.5 py-0.5 rounded tracking-widest uppercase font-headline" title="1.mp4">1</span>
+            </button>
+            <button onclick="changeVideo('./Galeria/videos/PXL_20260613_190137699~2.mp4')" class="flex-shrink-0 w-32 h-20 bg-surface-variant rounded border-2 border-primary/50 hover:border-primary overflow-hidden relative group transition-all">
+                <div class="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-primary/20 transition-all">
+                    <span class="material-symbols-outlined text-white drop-shadow-md">play_arrow</span>
+                </div>
+                <span class="absolute bottom-1.5 left-1.5 text-[10px] text-white font-bold bg-black/80 px-1.5 py-0.5 rounded tracking-widest uppercase font-headline" title="PXL_20260613_190137699~2.mp4">PXL_20260613_19</span>
+            </button>
+            <button onclick="changeVideo('./Galeria/videos/WhatsApp Video 2026-07-29 at 2.48.17 PM.mp4')" class="flex-shrink-0 w-32 h-20 bg-surface-variant rounded border-2 border-primary/50 hover:border-primary overflow-hidden relative group transition-all">
+                <div class="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-primary/20 transition-all">
+                    <span class="material-symbols-outlined text-white drop-shadow-md">play_arrow</span>
+                </div>
+                <span class="absolute bottom-1.5 left-1.5 text-[10px] text-white font-bold bg-black/80 px-1.5 py-0.5 rounded tracking-widest uppercase font-headline" title="WhatsApp Video 2026-07-29 at 2.48.17 PM.mp4">WhatsApp Video </span>
+            </button>
+            <button onclick="changeVideo('./Galeria/videos/WhatsApp Video 2026-07-29 at 2.49.04 PM.mp4')" class="flex-shrink-0 w-32 h-20 bg-surface-variant rounded border-2 border-primary/50 hover:border-primary overflow-hidden relative group transition-all">
+                <div class="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-primary/20 transition-all">
+                    <span class="material-symbols-outlined text-white drop-shadow-md">play_arrow</span>
+                </div>
+                <span class="absolute bottom-1.5 left-1.5 text-[10px] text-white font-bold bg-black/80 px-1.5 py-0.5 rounded tracking-widest uppercase font-headline" title="WhatsApp Video 2026-07-29 at 2.49.04 PM.mp4">WhatsApp Video </span>
+            </button>
+            <!-- DYNAMIC_PLAYLIST_END -->
+        </div>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById('videoModal');
+    const video = document.getElementById('routineVideo');
+    const closeBtn = document.getElementById('closeModalBtn');
+    const navBtn = document.getElementById('navRoutinesBtn');
+    const navBtnMobile = document.getElementById('navRoutinesBtnMobile');
+    const heroBtn = document.getElementById('heroRoutinesBtn');
+
+    function changeVideo(src) {
+        video.src = src;
+        video.play().catch(e => console.log('Auto-play prevented'));
+    }
+
+    function openModal() {
+        modal.classList.remove('hidden');
+        setTimeout(() => {
+            modal.classList.remove('opacity-0');
+        }, 10);
+        // Reset to first video when opening if we want, or keep current. We keep current.
+        video.play().catch(e => console.log('Auto-play prevented'));
+    }
+
+    function closeModal() {
+        modal.classList.add('opacity-0');
+        video.pause();
+        setTimeout(() => {
+            modal.classList.add('hidden');
+        }, 300);
+    }
+
+    if(navBtn) navBtn.addEventListener('click', openModal);
+    if(navBtnMobile) navBtnMobile.addEventListener('click', () => { closeMobileMenu(); openModal(); });
+    if(heroBtn) heroBtn.addEventListener('click', openModal);
+    if(closeBtn) closeBtn.addEventListener('click', closeModal);
+    
+    // Mobile Menu Logic
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const closeMobileMenuBtn = document.getElementById('closeMobileMenuBtn');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+    const mobileJoinBtn = document.getElementById('mobileJoinBtn');
+
+    function openMobileMenu() {
+        document.body.classList.add('overflow-hidden');
+        mobileMenuOverlay.classList.remove('hidden');
+        mobileMenu.classList.remove('hidden');
+        setTimeout(() => {
+            mobileMenuOverlay.classList.remove('opacity-0');
+            mobileMenu.classList.remove('-translate-x-full');
+        }, 10);
+    }
+
+    function closeMobileMenu() {
+        document.body.classList.remove('overflow-hidden');
+        mobileMenuOverlay.classList.add('opacity-0');
+        mobileMenu.classList.add('-translate-x-full');
+        setTimeout(() => {
+            mobileMenuOverlay.classList.add('hidden');
+            mobileMenu.classList.add('hidden');
+        }, 300);
+    }
+
+    if(mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMobileMenu);
+    if(closeMobileMenuBtn) closeMobileMenuBtn.addEventListener('click', closeMobileMenu);
+    if(mobileMenuOverlay) mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+    
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+    });
+    
+    if(mobileJoinBtn) {
+        mobileJoinBtn.addEventListener('click', () => {
+            closeMobileMenu();
+            openJoinModal();
+        });
+    }
+    
+    // Close on background click
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+    });
+
+    // Join Modal Logic
+    const joinModal = document.getElementById('joinModal');
+    const closeJoinBtn = document.getElementById('closeJoinModalBtn');
+    
+    const navJoinBtn = document.getElementById('navJoinBtn');
+    const heroJoinBtn = document.getElementById('heroJoinBtn');
+    const ctaJoinBtn = document.getElementById('ctaJoinBtn');
+
+    function openJoinModal() {
+        joinModal.classList.remove('hidden');
+        setTimeout(() => {
+            joinModal.classList.remove('opacity-0');
+        }, 10);
+    }
+
+    function closeJoinModal() {
+        joinModal.classList.add('opacity-0');
+        setTimeout(() => {
+            joinModal.classList.add('hidden');
+        }, 300);
+    }
+
+    if(navJoinBtn) navJoinBtn.addEventListener('click', openJoinModal);
+    if(heroJoinBtn) heroJoinBtn.addEventListener('click', openJoinModal);
+    if(ctaJoinBtn) ctaJoinBtn.addEventListener('click', openJoinModal);
+    closeJoinBtn.addEventListener('click', closeJoinModal);
+
+    joinModal.addEventListener('click', (e) => {
+        if (e.target === joinModal) closeJoinModal();
+    });
+</script>
+</body></html>
